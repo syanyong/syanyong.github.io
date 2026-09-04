@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-08-14'
+  last_updated: '2026-09-04'
 papers:
   _sLWkcgAAAAJ:2osOgNQ5qMEC:
     citations: 1
@@ -22,7 +22,7 @@ papers:
     title: A Novel Robust Adaptive Control for PMDC Servo Motor Incorporating Recursive Least Square and Particle Swarm Optimization
     year: '2023'
   _sLWkcgAAAAJ:W7OEmFMy1HYC:
-    citations: 8
+    citations: 10
     title: Localization for Outdoor Mobile Robot Using LiDAR and RTK-GNSS/INS.
     year: '2024'
   _sLWkcgAAAAJ:Y0pCki6q_DkC:
