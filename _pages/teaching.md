@@ -24,6 +24,9 @@ nav_order: 6
 
 ## Invited Speaker & Professional Training Experience
 
+- **2026.11:** Invited Lecturer, *Mobile Robot and Digital Twin*, multiple cohorts (Bangkok and Surat Thani), Upskill/Reskill Training Program under the BOI-STEM++ Project, Thailand Board of Investment (BOI)
+- **2026.10:** Invited Lecturer, *Database and SQL Fundamentals*, SCG Packaging (SCGP)
+- **2026.09:** Invited Lecturer, *Workflow Automation with n8n for AI/ML: LINE OA Integration and RAG-based LLM Chatbots*, THAI-SMART Triple Helix Project (PMU-B, Seagate, and School of Engineering, KMITL)
 - **2026.06** Invited Lecturer, Machine Vision Training, THAI-SMART Triple Helix Project (PMU-B, Seagate, and School of Engineering, KMITL)
 - **2026** Invited Lecturer, _“Predictive Maintenance & Agentic AI”_ (3 cohorts: Mar 21-22, Apr 6-7, Apr 29-30), Intelligent Automation Skills Development Project, depa Digital Manpower Fund <a href="{{ '/assets/img/depa_2026.jpg' | relative_url }}" target="_blank" title="View Photo" class="ml-1" style="color: #007bff;"><i class="fas fa-image"></i></a>
 - **2025** Invited Lecturer, AI/ML Training Program for Machine Learning and Semiconductor Workforce Development (บพค.)
