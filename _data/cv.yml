@@ -16,8 +16,6 @@
       value: https://syanyong.github.io
     - name: Nationality
       value: Thai
-    - name: Date of Birth
-      value: 2 January 1990
 
 - title: Professional Experience
   type: time_table
@@ -37,44 +35,46 @@
         - Triple Helix Project (PMU-B & Seagate & KMITL Collaboration), Year 1
     - title: Full-time Lecturer
       institution: Department of Robotics and AI, School of Engineering, King Mongkut's Institute of Technology Ladkrabang, Bangkok, Thailand
-      year: 2023.06 - 2026.01
+      year: 2023.06 - 2025.12
       description:
-        - "Courses taught: ARTIFICIAL INTELLIGENCE (Graduate program), MOBILE ROBOTS, MICROPROCESSOR AND INTERFACE, and ADVANCED COMPUTER PROGRAMMING."
-    - title: Visiting Researcher
-      institution: Multimedia Computing Systems Laboratory, Sungkyunkwan University (SKKU), Seoul, Republic of Korea
-      year: 2022.12 - 2023.03
+        - "Courses taught: Artificial Intelligence (Graduate program), Mobile Robots, Microprocessor and Interface, and Advanced Computer Programming."
+    - title: Visiting Research Student
+      institution: MCSLab, Sungkyunkwan University, Seoul, South Korea
+      year: 2023.01 - 2023.03
     - title: Adjunct Lecturer and Researcher
       institution: King Mongkut's Institute of Technology Ladkrabang, Bangkok, Thailand
       year: 2019.08 - 2022.12
       description:
         - "Courses taught: Computer Programming and Mobile Robot."
-    - title: Software Engineer/Consultant
-      institution: Foster Engineering Co., Ltd., Bangkok, Thailand
-      year: 2020.11 - 2022.10
-      description:
-        - "Developed web-based inventory management and data analytics systems for chemical manufacturing clients, including Unilever."
-        - "Consulted on Docker-based deployment, data-transformation pipelines, and machine learning-based predictive control."
-        - "Technologies: SAP, Docker, MongoDB, Microsoft SQL Server, PostgreSQL, NodeJS, Python, ReactJS, Windows Server, VMware vSphere, Wonderware InBatch, and SCADA platforms."
-    - title: Application Engineer
-      institution: Bombardier Transportation Signal Thailand Ltd. (now ALSTOM)
-      year: 2014.10 - 2019.02
+    - title: Application Design Engineer, Railway Interlocking (IXL) Systems
+      institution: Bombardier Transportation Signal (Thailand) Ltd. (now Alstom)
+      year: 2014.10 - 2019.03
       description:
         - "Developed a Python-based automated testing framework for interlocking applications."
         - "Work package leader for Interlocking Application Development under the CITYFLO650 moving-block solution."
         - "Projects: MRT Purple Line (CITYFLO650), Thailand; BTS Green Line Extension (CITYFLO450), Thailand; Durban Re-signalling (CITYFLO200), South Africa; and Rail Systems Alliance CITYFLO650, Melbourne, Australia."
 
-- title: Publications
+- title: Publications (2011–2026)
   type: time_table
   contents:
+    - title: "A Bayesian-Optimized Deep Scaled Stacking Framework for Data-Driven Intelligent Control in Continuous Oil Refining Process"
+      institution: "Pattharapol Choonarong and Sarucha Yanyong. IEEE Access, 14, 116017-116037."
+      year: 2026
+    - title: "AI-Based Optimization Framework for Scheduling Autonomous Rail-Guided Vehicles in Warehouse Systems"
+      institution: "R. Keawchai and Sarucha Yanyong. 2026 18th International Conference on Knowledge and Smart Technology (KST)."
+      year: 2026
     - title: "Experimental realization of PSO-based hybrid adaptive sliding mode control for force impedance control systems"
       institution: "Sarucha Yanyong and Somyot Kaitwanidvilai. Results in Control and Optimization, 19, 100548."
       year: 2025
     - title: "Localization for Outdoor Mobile Robot Using LiDAR and RTK-GNSS/INS"
-      institution: "Thepsit Thepsit, Poom Konghuayrob, Anakkapon Saenthon, and Sarucha Yanyong. Sensors and Materials, 36(4), 1405-1418."
+      institution: "Thitipong Thepsit, Poom Konghuayrob, Anakkapon Saenthon, and Sarucha Yanyong. Sensors and Materials, 36(4), 1405-1418."
       year: 2024
     - title: "Hybrid Deep Learning and FAST-BRISK 3D Object Detection Technique for Bin-picking Application"
-      institution: "Taweesoontorn Taweesoontorn, Sarucha Yanyong, and Poom Konghuayrob. Sensors and Materials, 36(4), 1389-1404."
+      institution: "Thanakrit Taweesoontorn, Sarucha Yanyong, and Poom Konghuayrob. Sensors and Materials, 36(4), 1389-1404."
       year: 2024
+    - title: "Autonomous Rescue Hexapod Robot with AI Human Detection and Tracking"
+      institution: "Chissanupong Saengsint, Kidtipod Chuntacheevakul, Kirawut Chalermkitpaisan, Napak Suthapintu, Pavares Tomaneenilrat, Navavee Jungwongsuk, Sarucha Yanyong, Poom Konghuayrob, and Supun Dissanyaka. IEEE ROBIO 2023, 1-6."
+      year: 2023
     - title: "Autonomous Modular Harvesting System for Vertical Aeroponic Farming"
       institution: "Asnapetch Panit, Ruangrit Chalermpong, Tongsri Napat, Dissanayaka Supuni, and Sarucha Yanyong. IEEE ROBIO 2023."
       year: 2023
@@ -85,16 +85,16 @@
       institution: "Maethinee Songthai, Sarucha Yanyong, and Somyot Kaitwanidvilai. IMECS 2023."
       year: 2023
     - title: "Energy Prediction of Cleanroom-type Differential Drive Mobile Robot Based on Recurrent Neural Network"
-      institution: "Sarucha Yanyong, Poom Konghuayrob, and Somyot Kaitwanidvilai. Sensors and Materials, 35."
+      institution: "Sarucha Yanyong, Poom Konghuayrob, Punyavee Chaisiri, and Somyot Kaitwanidvilai. Sensors and Materials, 35(4), 1497-1508."
       year: 2023
     - title: "Sensor Fusion of Light Detection and Ranging and iBeacon to Enhance Accuracy of Autonomous Mobile Robot in Hard Disk Drive Clean Room Production Line"
-      institution: "Sarucha Yanyong, Somyot Kaitwanidvilai, Rattapoohm Parichatprecha, and Poom Konghuayrob. Sensors and Materials, 35."
+      institution: "Sarucha Yanyong, Rattapoohm Parichatprecha, Punyavee Chaisiri, Somyot Kaitwanidvilai, and Poom Konghuayrob. Sensors and Materials, 35(4), 1473-1486."
       year: 2023
     - title: "PSO based adaptive force controller"
       institution: "Somyot Kaitwanidvilai, Sarucha Yanyong, and Anakkapon Saenthon. IMECS 2013."
       year: 2013
     - title: "Hybrid adaptive impedance force controller using bang-bang and particle swarm optimization approaches"
-      institution: "Sarucha Yanyong and Somyot Kaitwanidvilai. IEEE-ROBIO 2011."
+      institution: "Sarucha Yanyong and Somyot Kaitwanidvilai. IEEE ROBIO 2011."
       year: 2011
 
 - title: Awards and Scholarships
@@ -120,6 +120,17 @@
 - title: Invited Speaker and Professional Training Experience
   type: time_table
   contents:
+    - title: "Invited Lecturer, Mobile Robot and Digital Twin"
+      institution: "Upskill/Reskill Training Program under the BOI-STEM++ Project, Thailand Board of Investment (BOI)"
+      year: 2026.11
+      description:
+        - "Multiple cohorts (Bangkok and Surat Thani)."
+    - title: "Invited Lecturer, Database and SQL Fundamentals"
+      institution: "SCG Packaging (SCGP)"
+      year: 2026.10
+    - title: "Invited Lecturer, Workflow Automation with n8n for AI/ML: LINE OA Integration and RAG-based LLM Chatbots"
+      institution: "THAI-SMART Triple Helix Project (Program Management Unit for Human Resources & Institutional Development, Research and Innovation (PMU-B), Seagate Technology, and School of Engineering, King Mongkut's Institute of Technology Ladkrabang)"
+      year: 2026.09
     - title: "Invited Lecturer, Machine Vision Training"
       institution: "THAI-SMART Triple Helix Project (PMU-B, Seagate, and School of Engineering, KMITL)"
       year: 2026.06
@@ -172,16 +183,16 @@
       institution: "Funded by King Mongkut's Institute of Technology Ladkrabang. Role: AI Researcher."
       year: 2023 - 2024
     - title: "Intelligent Anti-robbery Police System in Chachoengsao"
-      institution: "Funded by Program Management Unit Competitiveness (PMUC). Role: AI Researcher."
+      institution: "Funded by Program Management Unit for Competitiveness (PMUC). Role: AI Researcher."
       year: 2023 - 2024
     - title: "Development of Smart and Green Damping Block for Noise Reduction of Railway Track (Eco-Smart Damping Block)"
-      institution: "Funded by Program Management Unit Competitiveness (PMUC). Role: Researcher (IoT and Smart System)."
+      institution: "Funded by Program Management Unit for Competitiveness (PMUC). Role: Researcher (IoT and Smart System)."
       year: 2022 - 2023
     - title: "The Autonomous Food Serving Robot on Train"
-      institution: "Funded by Program Management Unit Competitiveness (PMUC). Role: Researcher (Mobile Robotics)."
+      institution: "Funded by Program Management Unit for Competitiveness (PMUC). Role: Researcher (Mobile Robotics)."
       year: 2022 - 2023
     - title: "IoT-based Oxygen High Flow device"
-      institution: "Funded by Thailand National Metal and Materials Technology Center (MTEC). Role: Researcher (Embedded System and Backend)."
+      institution: "Funded by National Metal and Materials Technology Center (MTEC). Role: Researcher (Embedded System and Backend)."
       year: 2020 - 2021
     - title: "Smart vaccine inventory system"
       institution: "Funded by Ministry of Public Health of Thailand. Role: Researcher (Software Developer)."
@@ -196,13 +207,13 @@
       institution: "Funded by Yarnapund PCL and Thailand Research Fund (TRF). Role: Researcher (Computer vision and IoT system)."
       year: 2019
     - title: "Cassava starch packing improvement with the adaptive palletizing robot system"
-      institution: "Funded by Northeastern Starch (1987) Co., Ltd. and Thai Research Fund (TRF). Role: Researcher (Control system)."
+      institution: "Funded by Northeastern Starch (1987) Co., Ltd. and Thailand Research Fund (TRF). Role: Researcher (Control system)."
       year: 2019
     - title: "Articulated robot for a car's window drive cable assembly machine"
       institution: "Funded by Thai Steel Cable PC (TSC) and National Science and Technology Development Agency (NSTDA). Role: Researcher (IoT system)."
       year: 2019
     - title: "Autonomous Intelligent Vehicle for cleanroom type"
-      institution: "Funded by Seagate Technology (Thailand) Ltd. and Thai Research Fund (TRF). Role: Researcher (ROS GUI part)."
+      institution: "Funded by Seagate Technology (Thailand) Ltd. and Thailand Research Fund (TRF). Role: Researcher (ROS GUI part)."
       year: 2015 - 2019
     - title: "Visual inspection system for HSA Metrology"
       institution: "Funded by Seagate Technology (Thailand) Ltd. Role: Researcher (Computer vision)."

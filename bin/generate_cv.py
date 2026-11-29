@@ -182,8 +182,9 @@ def build_pdf(data: list[dict]):
         [paragraph("Email", styles["skill_title"]), paragraph(fields["Email"], styles["body"])],
         [paragraph("Website", styles["skill_title"]), paragraph(fields["Website"], styles["body"])],
         [paragraph("Nationality", styles["skill_title"]), paragraph(fields["Nationality"], styles["body"])],
-        [paragraph("Date of Birth", styles["skill_title"]), paragraph(fields["Date of Birth"], styles["body"])],
     ]
+    if "Date of Birth" in fields:
+        contact.append([paragraph("Date of Birth", styles["skill_title"]), paragraph(fields["Date of Birth"], styles["body"])])
     contact_table = Table(contact, colWidths=[0.95 * inch, 5.95 * inch], hAlign="LEFT")
     contact_table.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"), ("LEFTPADDING", (0, 0), (-1, -1), 0), ("RIGHTPADDING", (0, 0), (-1, -1), 0), ("BOTTOMPADDING", (0, 0), (-1, -1), 2)]))
     story.append(contact_table)
