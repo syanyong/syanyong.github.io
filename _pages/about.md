@@ -72,7 +72,7 @@ Sarucha Yanyong received the B.Eng. degree in mechatronics engineering, and the 
 <tr><td style="white-space: nowrap; vertical-align: top;">2026.01 – Present</td><td>Assistant Professor, Department of Robotics and AI, School of Engineering, KMITL</td></tr>
 <tr><td style="white-space: nowrap; vertical-align: top;">2023.06 – 2025.12</td><td>Full-time Lecturer, Department of Robotics and AI, School of Engineering, KMITL</td></tr>
 <tr><td style="white-space: nowrap; vertical-align: top;">2019.08 – 2022.12</td><td>Adjunct Lecturer, King Mongkut's Institute of Technology Ladkrabang</td></tr>
-<tr><td style="white-space: nowrap; vertical-align: top;">2014.10 – 2019.03</td><td>Application Design Engineer, Interlocking (IXL) Systems, Bombardier Transportation Signal (Thailand) Limited (Now ALSTOM)</td></tr>
+<tr><td style="white-space: nowrap; vertical-align: top;">2014.10 – 2019.03</td><td>Application Design Engineer, Railway Interlocking (IXL) Systems, Bombardier Transportation Signal (Thailand) Ltd. (now Alstom)</td></tr>
 <tr><td style="white-space: nowrap; vertical-align: top;">2012.03 – 2014.08</td><td>Research Assistant, Control System and Research Unit, KMITL &amp;  Seagate Technology (Thailand) Co., Ltd</td></tr>
 <tr><td style="white-space: nowrap; vertical-align: top;">2011.03 – 2011.06</td><td>Engineering Intern, Seagate Technology (Thailand) Co., Ltd.</td></tr>
 </tbody>
