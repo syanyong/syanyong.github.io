@@ -24,6 +24,7 @@ nav_order: 6
 
 ## Invited Speaker & Professional Training Experience
 
+- **2026.11:** Invited Lecturer, *Arduino Ventuno Q: Turn Ideas into Intelligence*, Workshop Series: Arduino Education Day 2026, Information Technology Museum, National Science Museum (NSM), Pathum Thani <a href="{{ '/assets/img/arduino_education_day_2026.jpg' | relative_url }}" target="_blank" title="View Poster" class="ml-1" style="color: #007bff;"><i class="fas fa-image"></i></a>
 - **2026.11:** Invited Lecturer, *Mobile Robot and Digital Twin*, multiple cohorts (Bangkok and Surat Thani), Upskill/Reskill Training Program under the BOI-STEM++ Project, Thailand Board of Investment (BOI)
 - **2026.10:** Invited Lecturer, *Database and SQL Fundamentals*, SCG Packaging (SCGP)
 - **2026.09:** Invited Lecturer, *Workflow Automation with n8n for AI/ML: LINE OA Integration and RAG-based LLM Chatbots*, THAI-SMART Triple Helix Project (PMU-B, Seagate, and School of Engineering, KMITL)
