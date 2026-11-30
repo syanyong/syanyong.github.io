@@ -3,11 +3,11 @@
   type: map
   contents:
     - name: Full Name
-      value: Asst. Prof. Dr. Sarucha Yanyong
+      value: Sarucha Yanyong, D.Eng.
     - name: Title
-      value: Lecturer
+      value: Assistant Professor
     - name: Department
-      value: Department of Robotics and AI, School of Engineering
+      value: Department of Robotics and AI Engineering, School of Engineering
     - name: Institution
       value: King Mongkut's Institute of Technology Ladkrabang
     - name: Email
@@ -25,7 +25,7 @@
       year: 2026.01 - Present
     - title: Industrial Consultant (Agentic AI Systems)
       institution: Seagate Technology (Thailand) Ltd., Teparak Plant
-      year: 2026.03 - 2026.09
+      year: 2026.03 - 2026.10
       description:
         - Triple Helix Project (PMU-B & Seagate & KMITL Collaboration)
     - title: Visiting Researcher, Wafer Process Technology Training

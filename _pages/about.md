@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Sarucha Yanyong, Ph.D.
+subtitle: Sarucha Yanyong, D.Eng.
 role: "ผศ.ดร.ศรุชา ยรรยง"
 profile:
   align: right
@@ -82,8 +82,8 @@ Sarucha Yanyong received the B.Eng. degree in mechatronics engineering, and the 
 
 <table>
 <tbody>
-<tr><td style="white-space: nowrap; vertical-align: top;">2026.03 – 2026.09</td><td>Industrial Consultant (Agentic AI Systems), Seagate Technology (Thailand), Teparak Plant</td></tr>
-<tr><td style="white-space: nowrap; vertical-align: top;">2025.09 – 2025.11</td><td>Visiting Researcher, Seagate Technology, Springtown, Northern Ireland, UK (Wafer Process Technology program)</td></tr>
+<tr><td style="white-space: nowrap; vertical-align: top;">2026.03 – 2026.10</td><td>Industrial Consultant (Agentic AI Systems), Seagate Technology (Thailand), Teparak Plant</td></tr>
+<tr><td style="white-space: nowrap; vertical-align: top;">2025.09 – 2025.11</td><td>Visiting Researcher, Seagate Technology, Springtown, Northern Ireland, United Kingdom (Wafer Process Technology program)</td></tr>
 <tr><td style="white-space: nowrap; vertical-align: top;">2023.01 – 2023.03</td><td>Visiting Research Student, MCSLab, Sungkyunkwan University, Seoul, South Korea</td></tr>
 </tbody>
 </table>
