@@ -409,12 +409,7 @@ ninja.data = [{
             },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
           title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
           description: "",
-          section: "News",},{id: "projects-machine-learning-assisted-pet-food-vending-machine-2023-2024",
-          title: 'Machine Learning-Assisted Pet Food Vending Machine (2023 - 2024)',
-          description: "Machine learning-powered automated pet food vending system",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/01_ml_pet_food/";
-            },},{id: "projects-smartcity-ml-for-weapon-detection-2022-2023",
+          section: "News",},{id: "projects-smartcity-ml-for-weapon-detection-2022-2023",
           title: 'SmartCity ML for Weapon Detection (2022 - 2023)',
           description: "Machine learning system for weapon detection in smart city applications",
           section: "Projects",handler: () => {
