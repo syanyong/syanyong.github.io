@@ -192,7 +192,7 @@ def build_pdf(data: list[dict]):
     for section in data:
         if section["title"] == "General Information":
             continue
-        story.append(Paragraph(section["title"], styles["header"]))
+        story.append(paragraph(section["title"], styles["header"]))
         if section["type"] == "nested_list":
             cells = []
             for entry in section["contents"]:

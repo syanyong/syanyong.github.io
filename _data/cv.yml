@@ -23,24 +23,11 @@
     - title: Assistant Professor
       institution: Department of Robotics and AI, School of Engineering, King Mongkut's Institute of Technology Ladkrabang, Bangkok, Thailand
       year: 2026.01 - Present
-    - title: Industrial Consultant (Agentic AI Systems)
-      institution: Seagate Technology (Thailand) Ltd., Teparak Plant
-      year: 2026.03 - 2026.10
-      description:
-        - Triple Helix Project (PMU-B & Seagate & KMITL Collaboration)
-    - title: Visiting Researcher, Wafer Process Technology Training
-      institution: Seagate Technology, Springtown Site, Northern Ireland, United Kingdom
-      year: 2025.09 - 2025.11
-      description:
-        - Triple Helix Project (PMU-B & Seagate & KMITL Collaboration), Year 1
     - title: Full-time Lecturer
       institution: Department of Robotics and AI, School of Engineering, King Mongkut's Institute of Technology Ladkrabang, Bangkok, Thailand
       year: 2023.06 - 2025.12
       description:
         - "Courses taught: Artificial Intelligence (Graduate program), Mobile Robots, Microprocessor and Interface, and Advanced Computer Programming."
-    - title: Visiting Research Student
-      institution: MCSLab, Sungkyunkwan University, Seoul, South Korea
-      year: 2023.01 - 2023.03
     - title: Adjunct Lecturer and Researcher
       institution: King Mongkut's Institute of Technology Ladkrabang, Bangkok, Thailand
       year: 2019.08 - 2022.12
@@ -53,6 +40,29 @@
         - "Developed a Python-based automated testing framework for interlocking applications."
         - "Work package leader for Interlocking Application Development under the CITYFLO650 moving-block solution."
         - "Projects: MRT Purple Line (CITYFLO650), Thailand; BTS Green Line Extension (CITYFLO450), Thailand; Durban Re-signalling (CITYFLO200), South Africa; and Rail Systems Alliance CITYFLO650, Melbourne, Australia."
+    - title: Research Assistant
+      institution: Control System and Research Unit, King Mongkut's Institute of Technology Ladkrabang & Seagate Technology (Thailand) Co., Ltd.
+      year: 2012.03 - 2014.08
+    - title: Engineering Intern
+      institution: Seagate Technology (Thailand) Co., Ltd.
+      year: 2011.03 - 2011.06
+
+- title: International & Industry Engagement
+  type: time_table
+  contents:
+    - title: Industrial Consultant (Agentic AI Systems)
+      institution: Seagate Technology (Thailand), Teparak Plant
+      year: 2026.03 - 2026.10
+      description:
+        - Triple Helix Project (PMU-B & Seagate & KMITL Collaboration)
+    - title: Visiting Researcher
+      institution: Seagate Technology, Springtown, Northern Ireland, United Kingdom (Wafer Process Technology program)
+      year: 2025.09 - 2025.11
+      description:
+        - Triple Helix Project (PMU-B & Seagate & KMITL Collaboration), Year 1
+    - title: Visiting Research Student
+      institution: MCSLab, Sungkyunkwan University, Seoul, South Korea
+      year: 2023.01 - 2023.03
 
 - title: Publications (2011–2026)
   type: time_table
